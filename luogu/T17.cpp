@@ -5,7 +5,6 @@
 #include <vector>
 #include <algorithm>
 #include <climits>
-
 using namespace std;
 
 int main() {
@@ -15,7 +14,7 @@ int main() {
     int n,p;
     cin>>n>>p;
 
-    vector<int>d(n+2,0);
+    vector<int> d(n+2,0);
     int prev=0;
     for (int i=1;i<=n;i++) {
         int score;
@@ -25,9 +24,9 @@ int main() {
     }
     for (int i=0;i<p;i++) {
         int x,y,z;
-        cin>>x>>y>>z;
+        cin >>x>>y>>z;
         d[x]+=z;
-        d[y+1]-=z;
+        d[x+1]-=z;
     }
     int cur=0,ans=INT_MAX;
     for (int i=1;i<=n;i++) {
