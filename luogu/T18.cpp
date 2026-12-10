@@ -23,6 +23,7 @@ bool check(const vector<long long>& a,int m,long long limit) {
     return cnt<=m;
 }
 
+
 int main() {
     ios::sync_with_stdio(false);
     cin.tie(nullptr);
