@@ -6,6 +6,7 @@
 #include <vector>
 #include <algorithm>
 
+
 using namespace std;
 
 bool check(const vector<long long>& a,int m,long long limit) {
